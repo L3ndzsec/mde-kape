@@ -50,7 +50,7 @@ A self-contained PowerShell script that deploys [KAPE (Kroll Artifact Parser and
 Open `kape-kape.ps1` and update the placeholders:
 
 ```powershell
-$CimId       = 'INC-ID-XXX'   # Your incident / case ID
+$INC-ID-XXX = # Your incident / case ID
 $SkipCleanup = $false          # Set $true to keep extracted files after collection
 $TargetString = 'KapeTriage'   # KAPE compound target — change if needed
 ```
