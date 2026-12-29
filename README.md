@@ -50,7 +50,7 @@ A self-contained PowerShell script that deploys [KAPE (Kroll Artifact Parser and
 Open `kape-kape.ps1` and update the placeholders:
 
 ```powershell
-$CimId       = 'CIM-XXXXXX'   # Your incident / case ID
+$CimId       = 'INC-ID-XXX'   # Your incident / case ID
 $SkipCleanup = $false          # Set $true to keep extracted files after collection
 $TargetString = 'KapeTriage'   # KAPE compound target — change if needed
 ```
@@ -110,7 +110,7 @@ C:\Windows\Temp\kape_<CIM-ID>_<COMPUTERNAME>_<timestamp>.zip
 ## Limitations
 
 - The script expects `kape.zip`; the repo ships `kape.7z` — manual conversion required before upload
-- `$CimId` must be set in the script before uploading to the library
+- Replace `INC-ID-XXX` with your actual incident ID before uploading to the library
 - KAPE targets are fixed to `KapeTriage` by default; modify `$TargetString` for other targets
 - Subject to MDE Live Response file size and session limits
 
