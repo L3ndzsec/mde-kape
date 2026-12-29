@@ -77,7 +77,7 @@ run kape-kape.ps1
 When complete, the script prints the retrieval command:
 
 ```
-getfile "C:\Windows\Temp\kape_<CIM-ID>_<COMPUTERNAME>_<timestamp>.zip"
+getfile "C:\Windows\Temp\kape_<INC-ID-XXX>_<COMPUTERNAME>_<timestamp>.zip"
 ```
 
 ---
@@ -102,7 +102,7 @@ getfile "C:\Windows\Temp\kape_<CIM-ID>_<COMPUTERNAME>_<timestamp>.zip"
 Artifacts are delivered as a single zip:
 
 ```
-C:\Windows\Temp\kape_<CIM-ID>_<COMPUTERNAME>_<timestamp>.zip
+C:\Windows\Temp\kape_<INC-ID-XXX>_<COMPUTERNAME>_<timestamp>.zip
 ```
 
 ---
