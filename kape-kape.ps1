@@ -11,7 +11,7 @@ $ErrorActionPreference = 'Stop'
 
 # --- hardcoded profile -------------------------------------------------------
 $Profile     = 'KAPE'
-$CimId       = 'CIM-XXXXXX'
+$CimId       = 'INC-ID-XXX'
 $SkipCleanup = $false
 $TargetString = 'KapeTriage'
 $ProfileDesc  = 'KapeTriage compound target — optimised for rapid response'
